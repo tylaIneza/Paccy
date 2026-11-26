@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512">
+  <defs>
+    <linearGradient id="bb-bg" x1="6" y1="4" x2="58" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3D7BFF"/>
+      <stop offset="1" stop-color="#0B3FD1"/>
+    </linearGradient>
+    <linearGradient id="bb-spark" x1="44" y1="6" x2="54" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFC233"/>
+      <stop offset="1" stop-color="#FF6B00"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bb-bg)"/>
+  <path d="M25 27V19a7 7 0 0 1 14 0v8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <path fill="#fff" d="M17.6 22h28.8a2.2 2.2 0 0 1 2.2 2l2.6 26a4.4 4.4 0 0 1-4.4 4.8H17.2a4.4 4.4 0 0 1-4.4-4.8l2.6-26a2.2 2.2 0 0 1 2.2-2z"/>
+  <circle cx="25" cy="27" r="1.9" fill="#1F5EFF"/>
+  <circle cx="39" cy="27" r="1.9" fill="#1F5EFF"/>
+  <path fill="#1F5EFF" fill-rule="evenodd" d="M25.5 32h7.8a4.4 4.4 0 0 1 0 8.8h-7.8zM25.5 40.8h9.2a4.4 4.4 0 0 1 0 8.8h-9.2zM28.8 34.9h4.2a1.5 1.5 0 0 1 0 3h-4.2zM28.8 43.7h5.4a1.5 1.5 0 0 1 0 3h-5.4z"/>
+  <path d="M50 6.5 45.5 14h4L48 20.5 53.5 12.5h-4z" fill="url(#bb-spark)" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/>
+</svg>
