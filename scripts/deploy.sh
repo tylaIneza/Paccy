@@ -6,7 +6,7 @@
 
 set -e
 
-APP_DIR="/var/www/newgen-store"
+APP_DIR="/var/www/byashara"
 
 echo ""
 echo "╔══════════════════════════════════════════╗"
@@ -33,7 +33,7 @@ echo "▶ Building Next.js application..."
 npm run build
 
 echo "▶ Restarting app..."
-pm2 restart newgen-store
+pm2 restart byashara
 
 echo ""
 echo "✅ Deployment complete!"
